@@ -1,6 +1,6 @@
 ---
-title: "50+ Logos Recommended Resources [Updated List]"
-excerpt: What are the best Logos resources you should buy? Here are my recommendations, organized by category.
+title: "The Best Logos Resources to Buy: My Top 10 + Full List"
+excerpt: The best Logos resources to buy. My top 10 must-haves, plus my full list of recommendations by category.
 last_modified_at: 2026-11-29
 tags:
 - Logos
