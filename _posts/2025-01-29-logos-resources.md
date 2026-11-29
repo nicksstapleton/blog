@@ -33,6 +33,13 @@ When I started building my library, I wanted someone to tell me which resources 
 
 Every title below links to it on Logos.com.
 
+## Get many of these in one bundle
+I worked with Logos to put together the [Nick Stapleton Study Bundle](https://logos.sjv.io/stapleton?sharedid=resources), which includes many of the resources on this list along with hundreds more, at a big discount compared to buying them one by one. Look for the <span class="bundle-tag">In my bundle</span> tag below.
+
+Some of my favorite resources can't go in the bundle because of publisher limitations, so I list them here to buy on their own.
+
+<a href="https://logos.sjv.io/stapleton?sharedid=resources" class="btn btn--primary">See the study bundle</a>
+
 ## Start here: my 10 must-haves
 If you only add a few resources, start with these.
 
@@ -40,7 +47,7 @@ If you only add a few resources, start with these.
 {% for item in site.data.logos_resources.top_picks %}
 {% assign q = item.search | default: item.title | url_encode %}
 {% assign target = "https://www.logos.com/search?query=" | append: q | url_encode %}
-<li><a href="{{ aff }}{{ target }}"><strong>{{ item.title }}</strong></a>{% if item.author %} by {{ item.author }}{% endif %}<br>{{ item.why }}</li>
+<li><a href="{{ aff }}{{ target }}"><strong>{{ item.title }}</strong></a>{% if item.author %} by {{ item.author }}{% endif %}{% if item.bundle %} <span class="bundle-tag">In my bundle</span>{% endif %}<br>{{ item.why }}</li>
 {% endfor %}
 </ol>
 
@@ -56,7 +63,7 @@ If you only add a few resources, start with these.
 {% for item in cat.items %}
 {% assign q = item.search | default: item.title | url_encode %}
 {% assign target = "https://www.logos.com/search?query=" | append: q | url_encode %}
-<li><a href="{{ aff }}{{ target }}">{{ item.title }}</a>{% if item.author %} by {{ item.author }}{% endif %}</li>
+<li><a href="{{ aff }}{{ target }}">{{ item.title }}</a>{% if item.author %} by {{ item.author }}{% endif %}{% if item.bundle %} <span class="bundle-tag">In my bundle</span>{% endif %}</li>
 {% endfor %}
 </ul>
 {% endfor %}

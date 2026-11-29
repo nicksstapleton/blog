@@ -2,20 +2,27 @@
 # Each title links to a Logos search for it (through my affiliate link).
 # To add one: add a line under the right category. "search" is optional;
 # use it when the title alone doesn't find the right product on Logos.
+# "bundle: true" shows an "In my bundle" tag (Nick Stapleton Study Bundle).
+# Update these when the bundle contents change.
 
 top_picks:
   - title: "The New Bible Dictionary, 3rd ed."
+    bundle: true
     why: "The one-volume Bible dictionary I'd buy first. Short, reliable articles on people, places and themes."
   - title: "New Dictionary of Biblical Theology"
+    bundle: true
     why: "Traces the big themes of Scripture from Genesis to Revelation. Great for sermon and study prep."
   - title: "Dictionary of Biblical Imagery"
+    bundle: true
     why: "Explains the images and symbols the Bible uses. It pops up in searches more than almost anything I own."
   - title: "NIV Biblical Theology Study Bible Notes"
     why: "Study Bible notes that keep connecting each passage to the whole story of the Bible."
   - title: "The IVP Bible Background Commentary"
+    bundle: true
     search: "IVP Bible Background Commentary"
     why: "Fills in the historical and cultural background that's easy to miss in English."
   - title: "Pillar New Testament Commentary"
+    bundle: true
     why: "Solid, readable exegetical commentaries. A strong all-around New Testament set."
   - title: "Commentary on the New Testament Use of the Old Testament"
     author: "G. K. Beale and D. A. Carson"
@@ -38,6 +45,7 @@ categories:
       - title: "CSB Study Bible"
       - title: "NIV Biblical Theology Study Bible Notes"
       - title: "The IVP Bible Background Commentary"
+        bundle: true
         search: "IVP Bible Background Commentary"
       - title: "An Introduction to the New Testament"
         author: "D. A. Carson and Douglas Moo"
@@ -46,28 +54,36 @@ categories:
     intro: "Quick, trustworthy articles on people, places and topics."
     items:
       - title: "The New Bible Dictionary, 3rd ed."
+        bundle: true
       - title: "Zondervan Illustrated Bible Dictionary"
       - title: "IVP Bible Dictionary Series"
+        bundle: true
         search: "IVP Bible Dictionaries"
 
   - name: "Commentaries"
     intro: "A mix of one-volume, technical and application-focused sets."
     items:
       - title: "New Bible Commentary"
+        bundle: true
       - title: "Handbook on the New Testament Use of the Old Testament"
         author: "G. K. Beale"
       - title: "Commentary on the New Testament Use of the Old Testament"
         author: "G. K. Beale and D. A. Carson"
       - title: "Exegetical Summaries"
+        bundle: true
       - title: "Pillar New Testament Commentary"
+        bundle: true
       - title: "ESV Expository Commentary"
+        bundle: true
       - title: "Zondervan Exegetical Commentary on the New Testament"
       - title: "New International Commentary on the Old and New Testament"
+        bundle: true
         search: "New International Commentary"
       - title: "New International Greek Testament Commentary"
       - title: "Baker Exegetical Commentary on the New Testament"
       - title: "NIV Application Commentary"
       - title: "New American Commentary"
+        bundle: true
 
   - name: "Systematic Theology"
     intro: "From short introductions to the classics."
@@ -82,8 +98,10 @@ categories:
       - title: "Finding the Right Hills to Die On"
         author: "Gavin Ortlund"
       - title: "A Little Book for New Theologians"
+        bundle: true
         author: "Kelly Kapic"
       - title: "Christian Theology: The Biblical Story and Our Faith"
+        bundle: true
         author: "Christopher W. Morgan and Robert A. Peterson"
       - title: "Guidebook for Instruction in the Christian Religion"
         author: "Herman Bavinck"
@@ -93,6 +111,7 @@ categories:
         author: "Herman Bavinck"
         search: "Reformed Dogmatics Bavinck"
       - title: "Institutes of the Christian Religion"
+        bundle: true
         author: "John Calvin"
       - title: "Foundations of Evangelical Theology"
 
@@ -104,6 +123,7 @@ categories:
       - title: "The Drama of Scripture"
         author: "Craig Bartholomew and Michael Goheen"
       - title: "New Studies in Biblical Theology"
+        bundle: true
       - title: "A New Testament Biblical Theology"
         author: "G. K. Beale"
       - title: "The King in His Beauty"
@@ -111,25 +131,32 @@ categories:
       - title: "An Old Testament Theology"
         author: "Bruce Waltke"
       - title: "God's Big Picture"
+        bundle: true
         author: "Vaughan Roberts"
       - title: "According to Plan"
+        bundle: true
         author: "Graeme Goldsworthy"
       - title: "The Temple and the Church's Mission"
+        bundle: true
         author: "G. K. Beale"
       - title: "Dominion and Dynasty"
+        bundle: true
         author: "Stephen G. Dempster"
 
   - name: "Theological Dictionaries"
     intro: "Go deeper on the Bible's major themes and ideas."
     items:
       - title: "New Dictionary of Biblical Theology"
+        bundle: true
       - title: "Dictionary of Biblical Imagery"
+        bundle: true
       - title: "Dictionary for Theological Interpretation of the Bible"
 
   - name: "Biblical Languages"
     intro: "For working in Greek and Hebrew."
     items:
       - title: "BDAG"
+        bundle: true
         search: "Greek-English Lexicon of the New Testament BDAG"
       - title: "HALOT"
         search: "Hebrew and Aramaic Lexicon of the Old Testament HALOT"
@@ -140,12 +167,15 @@ categories:
     intro: "Books that have shaped me, for devotion, ministry and conversations with skeptics."
     items:
       - title: "Knowing God"
+        bundle: true
         author: "J. I. Packer"
       - title: "What Is the Gospel?"
         author: "Greg Gilbert"
       - title: "Basic Christianity"
+        bundle: true
         author: "John Stott"
       - title: "On the Incarnation"
+        bundle: true
         author: "Athanasius"
       - title: "Christian Essentials Series"
       - title: "The Crucified King"
@@ -157,16 +187,20 @@ categories:
       - title: "Habits of Grace"
         author: "David Mathis"
       - title: "The Cross of Christ"
+        bundle: true
         author: "John Stott"
       - title: "Evangelism and the Sovereignty of God"
+        bundle: true
         author: "J. I. Packer"
       - title: "Christianity and Liberalism"
+        bundle: true
         author: "J. Gresham Machen"
       - title: "The Whole Christ"
         author: "Sinclair B. Ferguson"
       - title: "The Reformed Pastor"
         author: "Richard Baxter"
       - title: "The Book of Pastoral Rule"
+        bundle: true
         author: "Gregory the Great"
       - title: "Mere Christianity"
         author: "C. S. Lewis"
@@ -179,6 +213,7 @@ categories:
       - title: "Confronting Christianity"
         author: "Rebecca McLaughlin"
       - title: "Onward: Engaging the Culture Without Losing the Gospel"
+        bundle: true
         author: "Russell D. Moore"
       - title: "Strange New World"
         author: "Carl R. Trueman"
