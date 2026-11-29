@@ -9,6 +9,10 @@ top_picks:
   - title: "The New Bible Dictionary, 3rd ed."
     bundle: true
     why: "The one-volume Bible dictionary I'd buy first. Short, reliable articles on people, places and themes."
+  - title: "IVP Bible Dictionary Series"
+    search: "IVP Bible Dictionaries"
+    bundle: true
+    why: "Eight in-depth dictionaries covering every part of the Bible, from the Pentateuch to Paul."
   - title: "New Dictionary of Biblical Theology"
     bundle: true
     why: "Traces the big themes of Scripture from Genesis to Revelation. Great for sermon and study prep."
@@ -27,12 +31,9 @@ top_picks:
   - title: "Commentary on the New Testament Use of the Old Testament"
     author: "G. K. Beale and D. A. Carson"
     why: "Walks through every place the New Testament quotes or alludes to the Old."
-  - title: "God's Kingdom through God's Covenants"
-    author: "Peter Gentry and Stephen Wellum"
-    why: "A concise biblical theology built around the covenants."
-  - title: "Reformed Dogmatics, Abridged in One Volume"
-    author: "Herman Bavinck"
-    why: "Bavinck's systematic theology in one volume. Deep but manageable."
+  - title: "ESV Study Bible Notes"
+    search: "ESV Study Bible Notes"
+    why: "Thorough notes, maps and articles on every book of the Bible. I'm in it constantly."
   - title: "BDAG and HALOT"
     search: "BDAG HALOT"
     why: "The standard Greek and Hebrew lexicons. Worth it if you use the original languages."
@@ -41,7 +42,8 @@ categories:
   - name: "Reference"
     intro: "Study Bibles and introductions I reach for constantly."
     items:
-      - title: "ESV Study Bible"
+      - title: "ESV Study Bible Notes"
+        search: "ESV Study Bible Notes"
       - title: "CSB Study Bible"
       - title: "NIV Biblical Theology Study Bible Notes"
       - title: "The IVP Bible Background Commentary"
@@ -49,6 +51,8 @@ categories:
         search: "IVP Bible Background Commentary"
       - title: "An Introduction to the New Testament"
         author: "D. A. Carson and Douglas Moo"
+      - title: "How to Understand and Apply the Old and New Testaments (2 vols.)"
+        search: "How to Understand and Apply the Old and New Testaments"
 
   - name: "Bible Dictionaries"
     intro: "Quick, trustworthy articles on people, places and topics."
