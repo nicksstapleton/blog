@@ -262,3 +262,6 @@ blockquote { border-left: 4px solid $oak; color: $iron; }
   opacity: 0.8;
   margin: 0 0 1.5em;
 }
+
+// Resources page: top picks list
+.page__content ol.picks li { margin-bottom: 0.9em; }
