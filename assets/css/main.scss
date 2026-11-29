@@ -100,6 +100,13 @@ h3, h4, h5, h6 {
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
+// Nav icons: gold Font Awesome icons, same set as the sidebar links
+.greedy-nav a i {
+  color: $oak;
+  font-size: 0.8em;
+  margin-right: 0.45em;
+  vertical-align: 0.05em;
+}
 
 // Sharp corners everywhere, no pill buttons
 .btn, .page__taxonomy-item, .notice, .author__avatar img, img,
