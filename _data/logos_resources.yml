@@ -93,6 +93,7 @@ categories:
     intro: "From short introductions to the classics."
     items:
       - title: "Short Studies in Systematic Theology"
+      - title: "New Studies in Dogmatics"
       - title: "Faithful Theology: An Introduction"
         author: "Graham Cole"
       - title: "The Trinity: An Introduction"
@@ -128,6 +129,7 @@ categories:
         author: "Craig Bartholomew and Michael Goheen"
       - title: "New Studies in Biblical Theology"
         bundle: true
+      - title: "Short Studies in Biblical Theology"
       - title: "A New Testament Biblical Theology"
         author: "G. K. Beale"
       - title: "The King in His Beauty"
@@ -166,6 +168,8 @@ categories:
         search: "Hebrew and Aramaic Lexicon of the Old Testament HALOT"
       - title: "New International Dictionary of New Testament Theology and Exegesis"
         search: "NIDNTTE"
+      - title: "Exegetical Guide to the Greek New Testament"
+        search: "Exegetical Guide to the Greek New Testament EGGNT"
 
   - name: "Other Favorite Books"
     intro: "Books that have shaped me, for devotion, ministry and conversations with skeptics."
