@@ -1,7 +1,7 @@
 ---
 title: "The Best Logos Resources to Buy: My Top 10 + Full List"
 excerpt: The best Logos resources to buy. My top 10 must-haves, plus my full list of recommendations by category.
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-17
 tags:
 - Logos
 - Seminary
