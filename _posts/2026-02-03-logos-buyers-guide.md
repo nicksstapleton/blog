@@ -137,7 +137,7 @@ As mentioned earlier, the three subscription tiers cater to distinct needs. Unde
 ---
 
 
-✨ **Use my Logos affiliate link to get an [extended 60-day free trial on a Logos subscription](https://logos.sjv.io/stapleton?sharedid=guide)!**
+✨ **Use my Logos affiliate link to get an [extended 60-day free trial on a Logos subscription](https://logos.sjv.io/c/135250/2524153/26054?sharedid=guide&u=https://www.logos.com/partner/nick-stapleton)!**
 
 ## Logos Libraries Overview
 ![](/assets/images/l10-cost-and-affordability-illu-1-2x.png)
