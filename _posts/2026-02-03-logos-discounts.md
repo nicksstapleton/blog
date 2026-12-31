@@ -1,8 +1,8 @@
 ---
-title: The BEST Logos Discounts and Buying Tips [10-35% off]
+title: "Logos Coupon Codes and Discounts: 8 Ways to Save [10-35% off]"
 header:
   teaser: https://files.logoscdn.com/v1/assets/13874871/optimized
-excerpt: Good news! There are several ways to save money and get discounts on Logos.
+excerpt: "Looking for a Logos coupon code or discount code? Here are eight ways to save on Logos Bible Software, including an extended 60-day free trial."
 tags:
 - Logos
 - Logos Bible Software
@@ -14,6 +14,8 @@ related: false
 <p align="center">
 <img src="https://files.logoscdn.com/v1/assets/13874871/optimized" width="400"/>
 </p>
+
+**Looking for a Logos coupon code?** Codes change with each sale, so I share the current ones in [my newsletter](https://nickstapleton.kit.com). The discounts below work year-round.
 
 {% assign latest_issue = site.categories.newsletter | first %}{% if latest_issue %}
 **Current Logos sales:** I cover this month's sales and coupon codes in my newsletter. Latest issue ({{ latest_issue.date | date: "%B %-d, %Y" }}): [{{ latest_issue.title }}]({{ latest_issue.url | relative_url }}).
