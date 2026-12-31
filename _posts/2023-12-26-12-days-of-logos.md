@@ -17,13 +17,13 @@ I hope your Christmas was blessed! I am thankful for the tangible evidence of th
 
 ## Logos Base Package Sale
 
-[![](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/ti3yWvsGDmZL7gpKaxghCL)](https://logos.sjv.io/stapleton?sharedid=blog)
+[![](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/ti3yWvsGDmZL7gpKaxghCL)](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 If you're looking to get a Logos package, this is a great sale.
 
-[**See the sale**](https://logos.sjv.io/stapleton?sharedid=blog)
+[**See the sale**](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
-**Through January 6,** [**Logos packages are discounted up to 30%**](https://logos.sjv.io/stapleton?sharedid=blog)**!**
+**Through January 6,** [**Logos packages are discounted up to 30%**](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)**!**
 
 - Some [**my recommended Logos resources**](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton) are on sale, too.
 
@@ -41,13 +41,13 @@ Save on the 2023 new releases, best sellers, and hidden gems waiting to fill you
 
 ## **✨ More Savings This Month**
 
-[![](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/6HcsqegqiovEDxN3YPhTZg)](https://logos.sjv.io/stapleton?sharedid=blog)
+[![](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/6HcsqegqiovEDxN3YPhTZg)](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 Stick with Logos long enough and you’re bound to discover a favorite feature. But you can never really know which books will get you more results from those favorites—or can you? Feature Expansions do just that. They’re collections of books hand-picked to level up specific Logos features. 
 
 From now until January 1st, you can get the new Logos 10 Feature Expansions for up to 40% off. There are three sizes (S, M, and L) to fit your study needs. 
 
-[**See the sale**](https://logos.sjv.io/stapleton?sharedid=blog)
+[**See the sale**](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 ### **📖** [**Free Logos Book of the Month**](https://logos.sjv.io/freebook?sharedid=blog)​
 

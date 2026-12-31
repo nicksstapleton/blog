@@ -23,7 +23,7 @@ This month over at my website, I've recently written some new Logos posts you ma
 ## This Month's Sales at Logos
 
 [![Logos Sale 1](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/3iqrPeDAdTP3B6fS7g7ARF)](https://logos.sjv.io/monthly-sale?sharedid=blog)
-[![Logos Sale 2](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/avV87yNZA99Z6AsjhYgvCV?ar=1%3A1&fit=crop)](https://logos.sjv.io/stapleton?sharedid=blog)
+[![Logos Sale 2](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/avV87yNZA99Z6AsjhYgvCV?ar=1%3A1&fit=crop)](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 Starting October 5 through October 23rd, you can save up to 50% on:
 
@@ -40,7 +40,7 @@ Pastoral and ministry leader resources are also on sale for up to 50% this month
 ![Pastor's Appreciation Month Sale 1](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/avV87yNZA99Z6AsjhYgvCV?ar=1%3A1&fit=crop)
 ![Pastor's Appreciation Month Sale 2](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/rVfogFWLU1g2so2B5mhcxn?ar=1%3A1&fit=crop)
 
-[**See the sale**](https://logos.sjv.io/stapleton?sharedid=blog)
+[**See the sale**](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 ## **✨ More Savings This Month**
 

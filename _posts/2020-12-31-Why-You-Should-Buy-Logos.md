@@ -155,4 +155,4 @@ Use [my partner link](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&
 
 Ping me on [Twitter](https://twitter.com/nickstapleton) if you have any questions or just to say hello. 👋
 
-<figure> <a href="https://logos.sjv.io/stapleton?sharedid=blog"><img src="/assets/images/logos-10-discount.jpeg"></a> <figcaption>Full Disclosure: As a partner, I get a small commission for any base package purchases. I am grateful for the support and genuinely excited for you to get into Logos!</figcaption> </figure>
+<figure> <a href="https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton"><img src="/assets/images/logos-10-discount.jpeg"></a> <figcaption>Full Disclosure: As a partner, I get a small commission for any base package purchases. I am grateful for the support and genuinely excited for you to get into Logos!</figcaption> </figure>

@@ -38,7 +38,7 @@ Reminder: You can bookmark [my full list of recommended Logos resources](https:/
 
 A chance to spread Logos cheer! Get a Logos 10 package for 20% off, and Logos send you a free copy of Logos 10 Fundamentals to give away.
 
-[![See the sale](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/n31gJrw4vY6xitfQaGDfDi)](https://logos.sjv.io/stapleton?sharedid=blog)
+[![See the sale](https://embed.filekitcdn.com/e/hNVjR73AvkowGNyNfboPNC/n31gJrw4vY6xitfQaGDfDi)](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)
 
 ## ✨ More Savings This Month
 

@@ -11,7 +11,7 @@ header:
 {% include affiliate-disclosure.html %}
 ![](/assets/images/bc2023.png)
 
-One of my favorite Logos sales of the year is here! [Get up to 50% off the best commentaries for every book of the Bible](https://logos.sjv.io/stapleton?sharedid=blog)!
+One of my favorite Logos sales of the year is here! [Get up to 50% off the best commentaries for every book of the Bible](https://logos.sjv.io/c/135250/2524153/26054?sharedid=blog&u=https://www.logos.com/partner/nick-stapleton)!
 
 One my pro tips for anyone building a theological library is to avoid buying commentaries sets (unless there's a massive discount) and instead buy the best commentary for a given book of the Bible. Logos is encouraging you to do this by giving you the opportunity to buy individual commentaries at a significant discount! This sale only happens once a year.
 
