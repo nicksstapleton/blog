@@ -1,7 +1,7 @@
 ---
-title: Best Logos Library, Subscription, and Discount [2026 UPDATE] - Logos Bible Software Guide
-excerpt: Discover the best Logos Bible Software library, subscription plan, and discount options for 2026. Make the right choice with my expert recommendations.
-last_modified_at: 2026-11-14
+title: "Best Logos Library, Subscription, and Discount: Logos Bible Software Guide"
+excerpt: Discover the best Logos Bible Software library, subscription plan, and discount options. Make the right choice with my expert recommendations.
+last_modified_at: 2026-12-31
 related: false
 toc: true
 toc_label: Logos Buyer's Guide
@@ -16,7 +16,7 @@ tags:
 header:
   image: "/assets/images/Academic Discount-2026 Libraries-image.png"
   teaser: "/assets/images/LogosNewLibrary.jpg"
-meta_description: Get expert recommendations on the best Logos Bible Software library and subscription for 2026. Learn about discounts, features, and the right plan for your Bible study needs.
+meta_description: Get expert recommendations on the best Logos Bible Software library and subscription. Learn about discounts, features, and the right plan for your Bible study needs.
 
 ---
 
@@ -95,7 +95,7 @@ And again, any books, features, or content you purchase are yours forever and ac
 
 ### Pricing
 
-The price for each subscription tier varies, with Premium the least expensive and Max the most. Logos adjusts subscription pricing from time to time (the latest change is dated December 7, 2026), so rather than list numbers that go stale, here is [Logos's current subscription pricing](https://logos.sjv.io/c/135250/2524153/26054?sharedid=guide&u=https://www.logos.com/configure/subscriptions).
+The price for each subscription tier varies, with Premium the least expensive and Max the most. Logos adjusts subscription pricing from time to time, so rather than list numbers that go stale, here is [Logos's current subscription pricing](https://logos.sjv.io/c/135250/2524153/26054?sharedid=guide&u=https://www.logos.com/configure/subscriptions).
 
 A great way to save money is by paying upfront. Logos discounts annual plans, and if you pay for two years you get 24 months for the price of 19.
 

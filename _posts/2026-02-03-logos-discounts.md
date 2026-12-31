@@ -6,7 +6,7 @@ excerpt: Good news! There are several ways to save money and get discounts on Lo
 tags:
 - Logos
 - Logos Bible Software
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-31
 related: false
 ---
 
@@ -14,8 +14,6 @@ related: false
 <p align="center">
 <img src="https://files.logoscdn.com/v1/assets/13874871/optimized" width="400"/>
 </p>
-
-{% include deadline.html %}
 
 {% assign latest_issue = site.categories.newsletter | first %}{% if latest_issue %}
 **Current Logos sales:** I cover this month's sales and coupon codes in my newsletter. Latest issue ({{ latest_issue.date | date: "%B %-d, %Y" }}): [{{ latest_issue.title }}]({{ latest_issue.url | relative_url }}).
